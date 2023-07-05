@@ -1,5 +1,5 @@
-# Repository for Mahin
-Here all the projects made by Mahin and all upcoming team projects will be added. To view the projects, visit the next set of pages.
+# Wiki for Mahin
+This wiki is for Mahin who wants to achieve an IT career. All of his projects, certificates and learning workflow will be displayed and considered in his resume.
 
 ## About
 This is the repository for the student and mentee, **Mahin**, associated with the mentor **Ahmad Waqar**. 
